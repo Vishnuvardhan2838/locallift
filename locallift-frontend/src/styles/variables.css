@@ -1,0 +1,32 @@
+:root {
+
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+
+  --secondary: #10b981;
+
+  --accent: #f59e0b;
+
+  --danger: #ef4444;
+
+  --success: #22c55e;
+
+  --white: #ffffff;
+
+  --background: #f8fafc;
+
+  --card: #ffffff;
+
+  --border: #e5e7eb;
+
+  --text: #111827;
+
+  --text-light: #6b7280;
+
+  --shadow: 0 8px 25px rgba(0,0,0,.08);
+
+  --radius: 18px;
+
+  --transition: .3s ease;
+
+}

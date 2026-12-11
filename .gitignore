@@ -1,0 +1,24 @@
+# Eclipse / STS
+.metadata/
+**/.metadata/
+
+# Build files
+target/
+**/target/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend build
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
